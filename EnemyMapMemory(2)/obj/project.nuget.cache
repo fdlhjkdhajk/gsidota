@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "hgD7geJ5fIU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\АлехандрО\\Downloads\\EnemyMapMemory(2)\\EnemyMapMemory.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\АлехандрО\\.nuget\\packages\\dota2gsi\\2.1.1.8897\\dota2gsi.2.1.1.8897.nupkg.sha512",
+    "C:\\Users\\АлехандрО\\.nuget\\packages\\microsoft.csharp\\4.7.0\\microsoft.csharp.4.7.0.nupkg.sha512",
+    "C:\\Users\\АлехандрО\\.nuget\\packages\\newtonsoft.json\\13.0.3\\newtonsoft.json.13.0.3.nupkg.sha512",
+    "C:\\Users\\АлехандрО\\.nuget\\packages\\system.data.datasetextensions\\4.5.0\\system.data.datasetextensions.4.5.0.nupkg.sha512"
+  ],
+  "logs": []
+}
